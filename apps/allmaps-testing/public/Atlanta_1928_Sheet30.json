@@ -15,18 +15,21 @@
         "source": {
           "id": "https://iiif.ecds.io/iiif/3/Atlanta_1928_Sheet30.tif",
           "type": "Canvas",
-          "width": 5940,
-          "height": 5834
+          "width": 5937,
+          "height": 5832
         },
         "selector": {
           "type": "SvgSelector",
-          "value": "<svg width=\"5940\" height=\"5834\"><polygon points=\"354,412 5339,420 5339,5392 355,5400\" /></svg>"
+          "value": "<svg width=\"5937\" height=\"5832\"><polygon points=\"354,412 5337,420 5336,5390 354,5398\" /></svg>"
         }
       },
       "body": {
         "type": "FeatureCollection",
         "transformation": {
-          "type": "projective"
+          "type": "polynomial",
+          "options": {
+            "order": 1
+          }
         },
         "features": [
           {
@@ -49,7 +52,7 @@
             "type": "Feature",
             "properties": {
               "resourceCoords": [
-                5339,
+                5337,
                 420
               ]
             },
@@ -65,8 +68,8 @@
             "type": "Feature",
             "properties": {
               "resourceCoords": [
-                5339,
-                5392
+                5336,
+                5390
               ]
             },
             "geometry": {
@@ -81,8 +84,8 @@
             "type": "Feature",
             "properties": {
               "resourceCoords": [
-                355,
-                5400
+                354,
+                5398
               ]
             },
             "geometry": {

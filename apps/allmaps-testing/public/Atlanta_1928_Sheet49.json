@@ -15,26 +15,29 @@
         "source": {
           "id": "https://iiif.ecds.io/iiif/3/Atlanta_1928_Sheet49.tif",
           "type": "Canvas",
-          "width": 5940,
-          "height": 5936
+          "width": 5903,
+          "height": 5900
         },
         "selector": {
           "type": "SvgSelector",
-          "value": "<svg width=\"5940\" height=\"5936\"><polygon points=\"296,431 5356,444 5346,5490 284,5488\" /></svg>"
+          "value": "<svg width=\"5903\" height=\"5900\"><polygon points=\"294,429 5322,441 5313,5457 282,5455\" /></svg>"
         }
       },
       "body": {
         "type": "FeatureCollection",
         "transformation": {
-          "type": "projective"
+          "type": "polynomial",
+          "options": {
+            "order": 1
+          }
         },
         "features": [
           {
             "type": "Feature",
             "properties": {
               "resourceCoords": [
-                296,
-                431
+                294,
+                429
               ]
             },
             "geometry": {
@@ -49,8 +52,8 @@
             "type": "Feature",
             "properties": {
               "resourceCoords": [
-                5356,
-                444
+                5322,
+                441
               ]
             },
             "geometry": {
@@ -65,8 +68,8 @@
             "type": "Feature",
             "properties": {
               "resourceCoords": [
-                5346,
-                5490
+                5313,
+                5457
               ]
             },
             "geometry": {
@@ -81,8 +84,8 @@
             "type": "Feature",
             "properties": {
               "resourceCoords": [
-                284,
-                5488
+                282,
+                5455
               ]
             },
             "geometry": {

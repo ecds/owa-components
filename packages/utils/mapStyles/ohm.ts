@@ -48,8 +48,7 @@ export const ohm: StyleSpecification = {
   },
   sprite:
     "https://www.openhistoricalmap.org/map-styles/historical/historical_spritesheet",
-  glyphs:
-    "https://www.openhistoricalmap.org/map-styles/fonts/{fontstack}/{range}.pbf",
+  glyphs: "https://glyphs.ecds.io/{fontstack}/{range}.pbf",
   layers: [
     {
       id: "background",
