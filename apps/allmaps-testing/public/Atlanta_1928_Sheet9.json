@@ -15,36 +15,33 @@
         "source": {
           "id": "https://iiif.ecds.io/iiif/3/Atlanta_1928_Sheet9.tif",
           "type": "Canvas",
-          "width": 5941,
-          "height": 5874
+          "width": 5940,
+          "height": 5824
         },
         "selector": {
           "type": "SvgSelector",
-          "value": "<svg width=\"5941\" height=\"5874\"><polygon points=\"338,433 5324,433 5324,5415 338,5415\" /></svg>"
+          "value": "<svg width=\"5940\" height=\"5824\"><polygon points=\"358,410 5339,408 5335,5403 347,5406\" /></svg>"
         }
       },
       "body": {
         "type": "FeatureCollection",
         "transformation": {
-          "type": "polynomial",
-          "options": {
-            "order": 1
-          }
+          "type": "projective"
         },
         "features": [
           {
             "type": "Feature",
             "properties": {
               "resourceCoords": [
-                338,
-                433
+                358,
+                410
               ]
             },
             "geometry": {
               "type": "Point",
               "coordinates": [
-                -84.3364095639,
-                33.7833653292
+                -84.336667,
+                33.783333
               ]
             }
           },
@@ -52,15 +49,15 @@
             "type": "Feature",
             "properties": {
               "resourceCoords": [
-                5324,
-                433
+                5339,
+                408
               ]
             },
             "geometry": {
               "type": "Point",
               "coordinates": [
-                -84.3263728364,
-                33.7833653292
+                -84.326667,
+                33.783333
               ]
             }
           },
@@ -68,15 +65,15 @@
             "type": "Feature",
             "properties": {
               "resourceCoords": [
-                5324,
-                5415
+                5335,
+                5403
               ]
             },
             "geometry": {
               "type": "Point",
               "coordinates": [
-                -84.3263728364,
-                33.7733227017
+                -84.326667,
+                33.773333
               ]
             }
           },
@@ -84,15 +81,15 @@
             "type": "Feature",
             "properties": {
               "resourceCoords": [
-                338,
-                5415
+                347,
+                5406
               ]
             },
             "geometry": {
               "type": "Point",
               "coordinates": [
-                -84.3364095639,
-                33.7733227017
+                -84.336667,
+                33.773333
               ]
             }
           }

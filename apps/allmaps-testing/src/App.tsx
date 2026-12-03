@@ -53,8 +53,8 @@ const App = () => {
     if (!map || !mapLoaded) return;
 
     const warpedMapLayer = new WarpedMapLayer();
+    map.addLayer(warpedMapLayer);
     for (const sheet of SHEETS) {
-      map.addLayer(warpedMapLayer);
       warpedMapLayer.addGeoreferenceAnnotationByUrl(
         `${import.meta.env.BASE_URL}Atlanta_1928_Sheet${sheet}.json`,
       );
