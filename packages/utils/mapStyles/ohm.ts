@@ -36,8 +36,12 @@ export const ohm: StyleSpecification = {
     },
     terrainSource: {
       type: "raster-dem",
+      url: "https://pmtiles.ecds.io/dem1928.json",
       tileSize: 256,
-      tiles: ["https://tiles.mapterhorn.com/tilejson.json"],
+      minzoom: 11,
+      maxzoom: 15,
+      bounds: [-84.528809, 33.623768, -84.210205, 33.94336],
+      encoding: "terrarium",
     },
     hillshadeSource: {
       type: "raster-dem",
@@ -100,17 +104,17 @@ export const ohm: StyleSpecification = {
         "fill-color": "rgba(248, 247, 242, 1)",
       },
     },
-    // {
-    //   id: "hillshade",
-    //   type: "hillshade",
-    //   source: "hillshadeSource",
-    //   layout: {
-    //     visibility: "visible",
-    //   },
-    //   paint: {
-    //     "hillshade-shadow-color": "#473B24",
-    //   },
-    // },
+    {
+      id: "hillshade",
+      type: "hillshade",
+      source: "terrainSource",
+      layout: {
+        visibility: "visible",
+      },
+      paint: {
+        "hillshade-shadow-color": "#473B24",
+      },
+    },
     {
       id: "landuse_areas_military_overlay",
       type: "fill",
@@ -4875,8 +4879,8 @@ export const ohm: StyleSpecification = {
       },
     },
   ],
-  // terrain: {
-  //   source: "terrainSource",
-  //   exaggeration: 0.1,
-  // },
+  terrain: {
+    source: "terrainSource",
+    exaggeration: 2,
+  },
 };

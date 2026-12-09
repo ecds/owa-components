@@ -32,15 +32,17 @@ export const ohmModern: StyleSpecification = {
     },
     hillshadeSource: {
       type: "raster-dem",
-      url: "https://tiles.mapterhorn.com/tilejson.json",
+      url: "https://pmtiles.ecds.io/dem1928.json",
       tileSize: 256,
-      maxzoom: 16,
+      minzoom: 11,
+      maxzoom: 15,
+      bounds: [-84.528809, 33.623768, -84.210205, 33.94336],
+      encoding: "terrarium",
     },
   },
   sprite:
     "https://www.openhistoricalmap.org/map-styles/historical/historical_spritesheet",
-  glyphs:
-    "https://www.openhistoricalmap.org/map-styles/fonts/{fontstack}/{range}.pbf",
+  glyphs: "https://glyphs.ecds.io/{fontstack}/{range}.pbf",
   layers: [
     // ── Background ────────────────────────────────────────────────────────────
 
@@ -472,12 +474,17 @@ export const ohmModern: StyleSpecification = {
 
     // ── Hillshade ─────────────────────────────────────────────────────────────
 
-    // {
-    //   id: "ohm-hillshade",
-    //   type: "hillshade",
-    //   source: "hillshadeSource",
-    //   paint: { "hillshade-shadow-color": "#473B24" },
-    // },
+    {
+      id: "hillshade",
+      type: "hillshade",
+      source: "hillshadeSource",
+      layout: {
+        visibility: "visible",
+      },
+      paint: {
+        "hillshade-shadow-color": "#473B24",
+      },
+    },
 
     // ── Water ─────────────────────────────────────────────────────────────────
 
@@ -1116,4 +1123,8 @@ export const ohmModern: StyleSpecification = {
 
     ...ohmRoadLabelLayers(),
   ],
+  terrain: {
+    source: "hillshadeSource",
+    exaggeration: 2,
+  },
 };
