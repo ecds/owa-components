@@ -22,20 +22,11 @@ export const positron: StyleSpecification = {
       attribution:
         '<a href="https://www.openstreetmap.org/copyright" target="_blank">&copy; OpenStreetMap contributors</a>',
     },
-    dem: {
-      attribution:
-        '<a target="_blank" rel="noopener" href="https://registry.opendata.aws/terrain-tiles/">Terrain Tiles</a>',
-      type: "raster-dem",
-      tiles: [
-        "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/{z}/{x}/{y}.png",
-      ],
-      encoding: "terrarium",
-      tileSize: 256,
-      maxzoom: 13,
-    },
     terrain: {
       type: "raster-dem",
-      url: `https://api.maptiler.com/tiles/terrain-rgb-v2/tiles.json?key=uXfXuebPlkoPXiY3TPcv`,
+      url: "https://tiles.mapterhorn.com/tilejson.json",
+      tileSize: 256,
+      maxzoom: 16,
     },
   },
   layers: [
