@@ -2,7 +2,7 @@ name: Deploy to GitHub Pages
 
 on:
   push:
-    branches: [main]
+    branches: [main, develop]
   workflow_dispatch:
 
 permissions:
@@ -18,11 +18,11 @@ jobs:
   build:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v6
 
-      - uses: pnpm/action-setup@v4
+      - uses: pnpm/action-setup@v6
 
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@v6
         with:
           node-version: 24
           cache: pnpm
@@ -32,12 +32,10 @@ jobs:
       - name: Build apps
         run: |
           REPO=owa-components
-          ORG=ecds
-          BASE_URL=https://${ORG}.github.io/${REPO}
 
           for app in apps/*/; do
             name=$(basename "$app")
-            VITE_WP_BASE="${BASE_URL}/apps/${name}/" \
+            VITE_WP_BASE="/${REPO}/apps/${name}/" \
               pnpm --filter "$name" build
           done
 
@@ -84,7 +82,7 @@ jobs:
           apps=$(ls _site/apps/ | python3 -c "import sys,json; print(json.dumps(sys.stdin.read().split()))")
           sed -i "s|APPS_LIST|${apps}|" _site/index.html
 
-      - uses: actions/upload-pages-artifact@v3
+      - uses: actions/upload-pages-artifact@v5
         with:
           path: _site
 
@@ -96,16 +94,17 @@ jobs:
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - id: deployment
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@v5
 
   deploy-wp:
+    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v6
 
-      - uses: pnpm/action-setup@v4
+      - uses: pnpm/action-setup@v6
 
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@v6
         with:
           node-version: 24
           cache: pnpm

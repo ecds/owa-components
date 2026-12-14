@@ -1,77 +1,147 @@
-import { useEffect, useRef, useState } from "react";
 import "maplibre-gl/dist/maplibre-gl.css";
-import { filterByDate } from "@openhistoricalmap/maplibre-gl-dates";
-import maplibregl, { LngLat, LngLatBounds, Map } from "maplibre-gl";
-import { ohm } from "@owa-components/utils";
-import { immigrantData } from "./styles/immigrant_data";
-import { dataBounds } from "./data";
-import Legend from "./Legend";
-import Toggle1904 from "./Toggle1904";
+
+import chroma from "chroma-js";
+import { Carousel } from "nuka-carousel";
+import { useState } from "react";
+
+import { OWAPopup, PropertiesTable } from "@owa-components/ui";
+import { atl1895, atl1904, modern, ohmModern } from "@owa-components/utils";
+
+import BaseMapControl from "./components/BaseMapControl";
+import CarouselButtons from "./components/CarouselButtons";
+import Legend from "./components/Legend";
+import LegendControl from "./components/LegendControl";
+import { immigrantGroups } from "./data/groups";
+import { useCarouselWheel } from "./hooks/useCarouselWheel";
+import { useImmigrantMap } from "./hooks/useImmigrantMap";
+
+import type { ImmigrantGroupKey } from "./data/groups";
 
 const App = () => {
-  const mapRef = useRef<maplibregl.Map>(null);
-  const [map, setMap] = useState<Map | undefined>(undefined);
-  const containerRef = useRef<HTMLDivElement>(null);
-  const [mapLoaded, setMapLoaded] = useState<boolean>(false);
+  const [baseControlOpen, setBaseControlOpen] = useState<boolean>(false);
+  const {
+    containerRef,
+    currentStyle,
+    map,
+    selectedProperties,
+    selectedCoordinates,
+    setCurrentStyle,
+    selectedGroup,
+    setSelectedGroup,
+    setSelectedProperties,
+  } = useImmigrantMap();
 
-  useEffect(() => {
-    if (!containerRef.current) return;
+  const {
+    carouselRef,
+    wrapperRef: carouselWrapperRef,
+    afterSlide,
+  } = useCarouselWheel([selectedProperties]);
 
-    const _map = new maplibregl.Map({
-      center: new LngLat(-84.38979, 33.75432),
-      zoom: 14.0,
-      maxBounds: new LngLatBounds(
-        [-84.6591251582694, 33.62265121423327],
-        [-84.13899086471818, 33.93982091532807],
-      ),
-
-      container: containerRef.current,
-      style: ohm,
-    });
-
-    _map.once("styledata", () => {
-      filterByDate(_map, "1895-01-01");
-
-      _map.fitBounds(dataBounds, { padding: 50 });
-
-      for (const source of Object.keys(immigrantData.sources)) {
-        _map.addSource(source, immigrantData.sources[source]);
-      }
-
-      for (const layer of immigrantData.layers) {
-        _map.addLayer(layer);
-      }
-
-      mapRef.current = _map;
-      setMap(_map);
-      setMapLoaded(true);
-    });
-
-    return () => {
-      _map.remove();
-    };
-  }, []);
-
-  useEffect(() => {
-    if (!mapLoaded) return;
-    mapRef.current?.on("click", "landcover", ({ features }) => {
-      console.log(features);
-    });
-  }, [mapLoaded]);
+  const handlePopupClose = () => {
+    carouselRef.current?.goToPage(0);
+    setSelectedProperties(null);
+  };
 
   return (
-    <div ref={containerRef} style={{ width: "100%", height: "100%" }}>
-      <div
-        style={{
-          zIndex: 100,
-          backgroundColor: "oklab(1 0 0 / 0.75)",
-          position: "absolute",
-          left: "2rem",
-          top: "2rem",
-        }}
-      >
-        <Legend />
-        <Toggle1904 map={map} />
+    <div className="flex flex-col md:flex-row h-full bg-white">
+      <div className="hidden md:block md:h-full">
+        <Legend
+          selectedGroup={selectedGroup}
+          setSelectedGroup={setSelectedGroup}
+        />
+        <div className="flex flex-col ms-4">
+          <p className="m-0 mt-4 text-black">Select Base Map</p>
+          {[atl1895, atl1904, ohmModern, modern].map((style) => {
+            return (
+              <label
+                key={style.name}
+                htmlFor={style.name}
+                className="cursor-pointer text-black/80 text-sm"
+              >
+                <input
+                  id={style.name}
+                  type="radio"
+                  name="base-map"
+                  checked={currentStyle.name === style.name}
+                  onChange={() => setCurrentStyle(style)}
+                />
+                {style.name}
+              </label>
+            );
+          })}
+        </div>
+      </div>
+      <div className="grow">
+        <div ref={containerRef} className="relative w-full h-full">
+          <LegendControl
+            selectedGroup={selectedGroup}
+            setSelectedGroup={setSelectedGroup}
+          />
+          <BaseMapControl open={baseControlOpen} setOpen={setBaseControlOpen}>
+            <>
+              {[atl1895, atl1904, ohmModern, modern].map((style) => {
+                return (
+                  <label
+                    key={style.name}
+                    htmlFor={style.name}
+                    className="cursor-pointer text-black/80 text-sm px-2 py-1"
+                    onClick={() => {
+                      setCurrentStyle(style);
+                      setBaseControlOpen(false);
+                    }}
+                  >
+                    <input
+                      id={style.name}
+                      type="radio"
+                      name="base-map"
+                      checked={currentStyle.name === style.name}
+                    />
+                    {style.name}
+                  </label>
+                );
+              })}
+            </>
+          </BaseMapControl>
+          {selectedProperties && (
+            <OWAPopup
+              map={map}
+              coordinates={selectedCoordinates}
+              onClose={handlePopupClose}
+            >
+              <div ref={carouselWrapperRef}>
+                <Carousel
+                  ref={carouselRef}
+                  wrapMode="wrap"
+                  showArrows
+                  arrows={<CarouselButtons />}
+                  initialPage={0}
+                  afterSlide={afterSlide}
+                >
+                  {selectedProperties.map((personProps) => {
+                    const group = personProps.group as ImmigrantGroupKey;
+                    const color = immigrantGroups[group].color;
+                    return (
+                      <div key={personProps.id as string}>
+                        <PropertiesTable
+                          properties={personProps}
+                          style={{
+                            backgroundColor: chroma(color).alpha(0.15).css(),
+                            borderColor: color,
+                            borderWidth: "2px",
+                            borderCollapse: undefined,
+                            borderStyle: "solid",
+                            marginLeft: "auto",
+                            marginRight: "auto",
+                          }}
+                        />
+                      </div>
+                    );
+                  })}
+                </Carousel>
+              </div>
+            </OWAPopup>
+          )}
+        </div>
       </div>
     </div>
   );

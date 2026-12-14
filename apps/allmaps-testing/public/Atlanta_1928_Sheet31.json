@@ -1,0 +1,103 @@
+{
+  "@context": [
+    "http://iiif.io/api/extension/georef/1/context.json",
+    "http://iiif.io/api/presentation/3/context.json"
+  ],
+  "id": "https://example.org/annotations/Atlanta1928-Sheet31-georef",
+  "type": "AnnotationPage",
+  "items": [
+    {
+      "id": "https://example.org/annotations/Atlanta1928-Sheet31-georef/1",
+      "type": "Annotation",
+      "motivation": "georeferencing",
+      "target": {
+        "type": "SpecificResource",
+        "source": {
+          "id": "https://iiif.ecds.io/iiif/3/Atlanta_1928_Sheet31.tif",
+          "type": "Canvas",
+          "width": 5967,
+          "height": 5863
+        },
+        "selector": {
+          "type": "SvgSelector",
+          "value": "<svg width=\"5967\" height=\"5863\"><polygon points=\"347,436 5361,431 5367,5437 353,5451\" /></svg>"
+        }
+      },
+      "body": {
+        "type": "FeatureCollection",
+        "transformation": {
+          "type": "polynomial",
+          "options": {
+            "order": 1
+          }
+        },
+        "features": [
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                347,
+                436
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -84.326667,
+                33.753333
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                5361,
+                431
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -84.316667,
+                33.753333
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                5367,
+                5437
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -84.316667,
+                33.743333
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                353,
+                5451
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -84.326667,
+                33.743333
+              ]
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

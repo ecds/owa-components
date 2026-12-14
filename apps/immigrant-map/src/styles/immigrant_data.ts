@@ -1,155 +1,81 @@
-import type { StyleSpecification } from "maplibre-gl";
-import {
-  africa,
-  caribbeanLatinAm,
-  centralEurope,
-  china,
-  greatBritainColonies,
-  ireland,
-  mediterranean,
-  northwesternEurope,
-  russiaPoland,
-} from "../data";
+import { immigrants } from "../data";
+import { immigrantGroups } from "../data/groups";
 
-export const immigrantData: StyleSpecification = {
+import type { StyleSpecification } from "maplibre-gl";
+
+export const immigrantData = {
   version: 8,
   sources: {
-    africa: {
+    immigrants: {
       type: "geojson",
-      data: africa,
-    },
-    caribbean_latin_am: {
-      type: "geojson",
-      data: caribbeanLatinAm,
-    },
-    central_europe: {
-      type: "geojson",
-      data: centralEurope,
-    },
-    china: {
-      type: "geojson",
-      data: china,
-    },
-    great_britain_and_colonies: {
-      type: "geojson",
-      data: greatBritainColonies,
-    },
-    ireland: {
-      type: "geojson",
-      data: ireland,
-    },
-    mediterranean_me: {
-      type: "geojson",
-      data: mediterranean,
-    },
-    northwestern_europe: {
-      type: "geojson",
-      data: northwesternEurope,
-    },
-    russia_poland: {
-      type: "geojson",
-      data: russiaPoland,
+      data: immigrants,
     },
   },
   layers: [
+    // Shadow layer gives circles a sense of depth
     {
-      id: "africa",
-      source: "africa",
+      id: "immigrants-shadow",
+      source: "immigrants",
       type: "circle",
+      layout: { visibility: "visible" },
       paint: {
-        "circle-radius": 6,
-        "circle-color": "rgb(247, 129, 191)",
-        "circle-stroke-color": "lightgray",
-        "circle-stroke-width": 1,
+        "circle-radius": [
+          "interpolate",
+          ["linear"],
+          ["zoom"],
+          10,
+          9,
+          20,
+          6,
+        ],
+        "circle-blur": 0.6,
+        "circle-color": "rgba(0,0,0,0.35)",
+        "circle-translate": [1, 2],
       },
     },
     {
-      id: "caribbean_latin_am",
-      source: "caribbean_latin_am",
+      id: "immigrants",
+      source: "immigrants",
       type: "circle",
+      layout: { visibility: "visible" },
       paint: {
-        "circle-radius": 6,
-        "circle-color": "rgb(255, 255, 51)",
-        "circle-stroke-color": "lightgray",
-        "circle-stroke-width": 1,
-      },
-    },
-    {
-      id: "central_europe",
-      source: "central_europe",
-      type: "circle",
-      paint: {
-        "circle-radius": 6,
-        "circle-color": "rgb(255, 127, 0)",
-        "circle-stroke-color": "lightgray",
-        "circle-stroke-width": 1,
-      },
-    },
-    {
-      id: "china",
-      source: "china",
-      type: "circle",
-      paint: {
-        "circle-radius": 6,
-        "circle-color": "rgb(228, 26, 28)",
-        "circle-stroke-color": "lightgray",
-        "circle-stroke-width": 1,
-      },
-    },
-    {
-      id: "great_britain_and_colonies",
-      source: "great_britain_and_colonies",
-      type: "circle",
-      paint: {
-        "circle-radius": 6,
-        "circle-color": "rgb(55, 126, 184)",
-        "circle-stroke-color": "lightgray",
-        "circle-stroke-width": 1,
-      },
-    },
-    {
-      id: "ireland",
-      source: "ireland",
-      type: "circle",
-      paint: {
-        "circle-radius": 6,
-        "circle-color": "rgb(59, 237, 119)",
-        "circle-stroke-color": "lightgray",
-        "circle-stroke-width": 1,
-      },
-    },
-    {
-      id: "mediterranean_me",
-      source: "mediterranean_me",
-      type: "circle",
-      paint: {
-        "circle-radius": 6,
-        "circle-color": "rgb(77, 175, 74)",
-        "circle-stroke-color": "lightgray",
-        "circle-stroke-width": 1,
-      },
-    },
-    {
-      id: "northwestern_europe",
-      source: "northwestern_europe",
-      type: "circle",
-      paint: {
-        "circle-radius": 6,
-        "circle-color": "rgb(148, 79, 38)",
-        "circle-stroke-color": "lightgray",
-        "circle-stroke-width": 1,
-      },
-    },
-    {
-      id: "russia_poland",
-      source: "russia_poland",
-      type: "circle",
-      paint: {
-        "circle-radius": 6,
-        "circle-color": "rgb(152, 78, 163)",
-        "circle-stroke-color": "lightgray",
-        "circle-stroke-width": 1,
+        "circle-radius": [
+          "interpolate",
+          ["linear"],
+          ["zoom"],
+          // At zoom level 10, the circle is 5 pixels
+          10,
+          7,
+          // At zoom level 16, the circle is 50 pixels
+          20,
+          4,
+        ],
+        "circle-stroke-color": "rgba(255,255,255,0.85)",
+        "circle-stroke-width": 1.5,
+        "circle-color": [
+          "match",
+          ["get", "group"],
+          "afr",
+          immigrantGroups.afr.color,
+          "car_lat_am",
+          immigrantGroups.car_lat_am.color,
+          "ce",
+          immigrantGroups.ce.color,
+          "cn",
+          immigrantGroups.cn.color,
+          "gbe",
+          immigrantGroups.gbe.color,
+          "irl",
+          immigrantGroups.irl.color,
+          "med_meast",
+          immigrantGroups.med_meast.color,
+          "ne_we",
+          immigrantGroups.ne_we.color,
+          "cee",
+          immigrantGroups.cee.color,
+          "#000",
+        ],
       },
     },
   ],
-};
+} satisfies StyleSpecification;
