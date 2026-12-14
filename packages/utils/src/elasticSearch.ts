@@ -2,7 +2,7 @@ export const elasticSearchHeaders = () => {
   const esHeaders = new Headers();
   esHeaders.append(
     "authorization",
-    `ApiKey a3lGZl9aWUJkNXBlamZPVGNvY206aXVBSnZManNTMGVlQlAyMjkxZWRFUQ==`
+    `ApiKey dXJmaGRLSUJvMTFlb0ZEZ2JFT1I6LVJxLWh4bi1SSmlMSUQ4TkZranNfZw==`,
   );
   esHeaders.append("Content-Type", "application/json");
   return esHeaders;
@@ -46,7 +46,17 @@ export const recordsByType = async ({
   return data.hits.hits;
 };
 
-export const query = async ({ body, index }: { body: unknown; index: string }) => {
+export const query = async ({
+  body,
+  index,
+}: {
+  body: unknown;
+  index: string;
+}) => {
+  console.log(
+    "🚀 ~ query ~ ${host}/${index}/_search:",
+    `${host}/${index}/_search`,
+  );
   const response = await fetch(`${host}/${index}/_search`, {
     method: "POST",
     body: JSON.stringify(body),

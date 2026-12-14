@@ -1106,7 +1106,7 @@ export const ohmModern: StyleSpecification = {
       "source-layer": "buildings",
       minzoom: 16,
       paint: {
-        "fill-extrusion-color": "hsl(35, 8%, 85%)",
+        "fill-extrusion-color": "hsl(35, 8%, 100%)",
         "fill-extrusion-height": {
           property: "render_height",
           type: "identity",

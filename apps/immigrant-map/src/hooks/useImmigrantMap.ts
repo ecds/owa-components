@@ -54,15 +54,15 @@ export const useImmigrantMap = () => {
     const _map = new maplibregl.Map({
       center: new LngLat(-84.38979, 33.75432),
       zoom: 14.0,
-      dragRotate: false,
-      maxPitch: 0,
+      // dragRotate: false,
+      // maxPitch: 0,
       maxBounds: new LngLatBounds(
         [-84.6591251582694, 33.62265121423327],
         [-84.13899086471818, 33.93982091532807],
       ),
       container: containerRef.current,
       style: ohmModern,
-      cooperativeGestures: true,
+      // cooperativeGestures: true,
     });
 
     _map.on("error", ({ error }) => {
