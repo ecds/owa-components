@@ -135,6 +135,7 @@ function App() {
 
     map.on("mousemove", linkedLayer, mousemoveLink);
     map.on("mousemove", neighborhoodLayer, mousemoveNeighborhood);
+    console.log("🚀 ~ App ~ neighborhoodLayer:", map);
     map.on("mouseleave", linkedLayer, mouseleave);
     map.on("mouseleave", neighborhoodLayer, mouseleave);
     map.on("click", linkedLayer, onClick);
