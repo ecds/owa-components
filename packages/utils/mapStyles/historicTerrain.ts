@@ -31,15 +31,7 @@ export const historicTerrain: StyleSpecification = {
         visibility: "visible",
       },
       paint: {
-        "background-color": [
-          "interpolate",
-          ["linear"],
-          ["zoom"],
-          11,
-          "hsl(0, 0%, 53%)",
-          12,
-          "hsl(0, 0%, 93%)",
-        ],
+        "background-color": "#b7d7ca",
       },
     },
     {
