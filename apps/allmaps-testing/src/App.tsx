@@ -17,6 +17,29 @@ const SHEETS = [
   86, 87, 88,
 ];
 
+const ATL_1878_SHEETS = [
+  "A",
+  "B",
+  "C",
+  "D",
+  "E",
+  "F",
+  "G",
+  "H",
+  "I",
+  "J",
+  "K",
+  "L",
+  "M",
+  "N",
+  "O",
+  "P",
+  "Q",
+  "R",
+  "S",
+  "T",
+];
+
 const App = () => {
   const mapRef = useRef<maplibregl.Map>(null);
   const [map, setMap] = useState<Map | undefined>(undefined);
@@ -63,9 +86,11 @@ const App = () => {
     //     `${import.meta.env.BASE_URL}Atlanta_1928_Sheet${sheet}.json`,
     //   );
     // }
-    warpedMapLayer.addGeoreferenceAnnotationByUrl(
-      `${import.meta.env.BASE_URL}atlanta1878_plates.json`,
-    );
+    for (const sheet of ATL_1878_SHEETS) {
+      warpedMapLayer.addGeoreferenceAnnotationByUrl(
+        `${import.meta.env.BASE_URL}1878_plate${sheet}.json`,
+      );
+    }
   }, [map, mapLoaded]);
 
   return (

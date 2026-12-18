@@ -1,0 +1,112 @@
+{
+  "type": "Annotation",
+  "@context": [
+    "http://iiif.io/api/extension/georef/1/context.json",
+    "http://iiif.io/api/presentation/3/context.json"
+  ],
+  "motivation": "georeferencing",
+  "target": {
+    "type": "SpecificResource",
+    "source": {
+      "id": "https://iiif.ecds.io/iiif/3/1878_plateL.tiff",
+      "type": "ImageService3",
+      "height": 7272,
+      "width": 10532
+    },
+    "selector": {
+      "type": "SvgSelector",
+      "value": "<svg width=\"10532\" height=\"7272\"><polygon points=\"10154,651 10197,925 10220,947 10220,954 10192,954 10098,6669 9732,6667 9732,6677 9731,6677 9726,6697 9713,6697 9698,6677 9614,6671 635,6573 613,1041 8617,1019 10137,635\" /></svg>"
+    }
+  },
+  "body": {
+    "type": "FeatureCollection",
+    "transformation": {
+      "type": "polynomial",
+      "options": {
+        "order": 1
+      }
+    },
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "resourceCoords": [
+            0,
+            0
+          ]
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -84.37912504,
+            33.75568092
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "resourceCoords": [
+            10532,
+            0
+          ]
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -84.36185026,
+            33.75568092
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "resourceCoords": [
+            10532,
+            7272
+          ]
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -84.36185026,
+            33.74576351
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "resourceCoords": [
+            0,
+            7272
+          ]
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -84.37912504,
+            33.74576351
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "resourceCoords": [
+            5266,
+            3636
+          ]
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -84.37048765,
+            33.75072236
+          ]
+        }
+      }
+    ]
+  }
+}
