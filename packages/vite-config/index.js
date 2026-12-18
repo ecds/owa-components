@@ -35,7 +35,7 @@ export function createWordPressConfig(options = {}) {
 
   return defineConfig({
     base: resolvedBase,
-    plugins: [...(reactless ? [] : [react()]), tailwindcss(), injectTailwindBase(), ...extraPlugins],
+    plugins: [...(reactless ? [] : [react()]), injectTailwindBase(), tailwindcss(),...extraPlugins],
     server: { hmr: true },
     build: {
       target,
