@@ -10,3 +10,4 @@ export * from "./background";
 export * from "./atl1904";
 export * from "./atl1895";
 export * from "./ohmModern";
+export * from "./historicTerrain";

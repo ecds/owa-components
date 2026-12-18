@@ -1,0 +1,2246 @@
+{
+  "type": "AnnotationPage",
+  "@context": "http://www.w3.org/ns/anno.jsonld",
+  "items": [
+    {
+      "type": "Annotation",
+      "@context": [
+        "http://iiif.io/api/extension/georef/1/context.json",
+        "http://iiif.io/api/presentation/3/context.json"
+      ],
+      "motivation": "georeferencing",
+      "target": {
+        "type": "SpecificResource",
+        "source": {
+          "id": "https://iiif.ecds.io/iiif/3/1878_plateA.tiff",
+          "type": "ImageService3",
+          "height": 6926,
+          "width": 10512
+        },
+        "selector": {
+          "type": "SvgSelector",
+          "value": "<svg width=\"10512\" height=\"6926\"><polygon points=\"6439,971 7296,966 8021,1357 8042,1340 8479,713 8485,620 9693,630 9672,1096 9360,1336 9029,1728 9060,1763 9716,2283 9692,2331 9103,3028 9095,3048 9701,3617 9281,4188 9284,4198 9489,4521 9960,4730 9470,5393 9445,5566 9424,6348 3771,6332 381,6260 944,5200 1341,4195 1341,4185 1266,4125 1100,3953 821,3257 719,3213 638,3240 624,3218 582,2885 613,1424 487,950 2648,966 3152,1264 3351,1167 3376,1167 3488,1228 3748,1111 3934,1049 4287,956 5023,945 5745,312\" /></svg>"
+        }
+      },
+      "body": {
+        "type": "FeatureCollection",
+        "transformation": {
+          "type": "polynomial",
+          "options": {
+            "order": 1
+          }
+        },
+        "features": [
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                0,
+                0
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -84.40100514,
+                33.75597136
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                10512,
+                0
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -84.3827217,
+                33.75597136
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                10512,
+                6926
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -84.3827217,
+                33.74595531
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                0,
+                6926
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -84.40100514,
+                33.74595531
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                5256,
+                3463
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -84.39186342,
+                33.75096348
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "type": "Annotation",
+      "@context": [
+        "http://iiif.io/api/extension/georef/1/context.json",
+        "http://iiif.io/api/presentation/3/context.json"
+      ],
+      "motivation": "georeferencing",
+      "target": {
+        "type": "SpecificResource",
+        "source": {
+          "id": "https://iiif.ecds.io/iiif/3/1878_plateB.tiff",
+          "type": "ImageService3",
+          "height": 7124,
+          "width": 5794
+        },
+        "selector": {
+          "type": "SvgSelector",
+          "value": "<svg width=\"5794\" height=\"7124\"><polygon points=\"4262,940 4262,1049 5104,1081 5126,6571 1142,6516 1164,5692 1191,5505 1697,4821 1215,4607 988,4247 1427,3645 818,3073 792,3035 1426,2280 1444,2244 729,1675 729,1641 1079,1230 1408,972 3998,940\" /></svg>"
+        }
+      },
+      "body": {
+        "type": "FeatureCollection",
+        "transformation": {
+          "type": "polynomial",
+          "options": {
+            "order": 1
+          }
+        },
+        "features": [
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                0,
+                0
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -84.38652808,
+                33.75574641
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                5794,
+                0
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -84.37695225,
+                33.75574641
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                5794,
+                7124
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -84.37695225,
+                33.74595684
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                0,
+                7124
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -84.38652808,
+                33.74595684
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                2897,
+                3562
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -84.38174017,
+                33.75085176
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "type": "Annotation",
+      "@context": [
+        "http://iiif.io/api/extension/georef/1/context.json",
+        "http://iiif.io/api/presentation/3/context.json"
+      ],
+      "motivation": "georeferencing",
+      "target": {
+        "type": "SpecificResource",
+        "source": {
+          "id": "https://iiif.ecds.io/iiif/3/1878_plateC.tiff",
+          "type": "ImageService3",
+          "height": 6942,
+          "width": 5429
+        },
+        "selector": {
+          "type": "SvgSelector",
+          "value": "<svg width=\"5429\" height=\"6942\"><polygon points=\"5033,912 4995,6565 4158,6532 4158,6427 1384,6459 1400,5992 180,5986 276,1007 2569,970 4871,912\" /></svg>"
+        }
+      },
+      "body": {
+        "type": "FeatureCollection",
+        "transformation": {
+          "type": "polynomial",
+          "options": {
+            "order": 1
+          }
+        },
+        "features": [
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                0,
+                0
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -84.38655419,
+                33.7634837
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                5429,
+                0
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -84.3773575,
+                33.7634837
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                5429,
+                6942
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -84.3773575,
+                33.75370684
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                0,
+                6942
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -84.38655419,
+                33.75370684
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                2714,
+                3471
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -84.38195669,
+                33.75859541
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "type": "Annotation",
+      "@context": [
+        "http://iiif.io/api/extension/georef/1/context.json",
+        "http://iiif.io/api/presentation/3/context.json"
+      ],
+      "motivation": "georeferencing",
+      "target": {
+        "type": "SpecificResource",
+        "source": {
+          "id": "https://iiif.ecds.io/iiif/3/1878_plateD.tiff",
+          "type": "ImageService3",
+          "height": 6927,
+          "width": 10536
+        },
+        "selector": {
+          "type": "SvgSelector",
+          "value": "<svg width=\"10536\" height=\"6927\"><polygon points=\"9808,813 9707,5829 9702,5868 9680,5901 9231,6542 8471,6137 7592,6143 6895,5472 6875,5481 6155,6116 5397,6127 5038,6222 4849,6285 4576,6408 4458,6344 4441,6344 4237,6445 3712,6137 1679,6127 809,6105 819,871 3191,818 8177,813\" /></svg>"
+        }
+      },
+      "body": {
+        "type": "FeatureCollection",
+        "transformation": {
+          "type": "polynomial",
+          "options": {
+            "order": 1
+          }
+        },
+        "features": [
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                0,
+                0
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -84.40271448,
+                33.7632213
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                10536,
+                0
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -84.38481395,
+                33.7632213
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                10536,
+                6927
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -84.38481395,
+                33.75343678
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                0,
+                6927
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -84.40271448,
+                33.75343678
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                5268,
+                3463
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -84.39376421,
+                33.75832989
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "type": "Annotation",
+      "@context": [
+        "http://iiif.io/api/extension/georef/1/context.json",
+        "http://iiif.io/api/presentation/3/context.json"
+      ],
+      "motivation": "georeferencing",
+      "target": {
+        "type": "SpecificResource",
+        "source": {
+          "id": "https://iiif.ecds.io/iiif/3/1878_plateE.tiff",
+          "type": "ImageService3",
+          "height": 6872,
+          "width": 10479
+        },
+        "selector": {
+          "type": "SvgSelector",
+          "value": "<svg width=\"10479\" height=\"6872\"><polygon points=\"2829,344 2824,836 10061,886 10050,6401 2085,6268 1810,6268 1788,6290 1776,6290 1776,6268 1776,6261 365,6446 412,345 2790,352 2790,345 2790,323 2801,323\" /></svg>"
+        }
+      },
+      "body": {
+        "type": "FeatureCollection",
+        "transformation": {
+          "type": "polynomial",
+          "options": {
+            "order": 1
+          }
+        },
+        "features": [
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                0,
+                0
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -84.41751705,
+                33.76317803
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                10479,
+                0
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -84.40062097,
+                33.76317803
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                10479,
+                6872
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -84.40062097,
+                33.75396607
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                0,
+                6872
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -84.41751705,
+                33.75396607
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                5239,
+                3436
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -84.40906982,
+                33.75857217
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "type": "Annotation",
+      "@context": [
+        "http://iiif.io/api/extension/georef/1/context.json",
+        "http://iiif.io/api/presentation/3/context.json"
+      ],
+      "motivation": "georeferencing",
+      "target": {
+        "type": "SpecificResource",
+        "source": {
+          "id": "https://iiif.ecds.io/iiif/3/1878_plateF.tiff",
+          "type": "ImageService3",
+          "height": 6895,
+          "width": 10551
+        },
+        "selector": {
+          "type": "SvgSelector",
+          "value": "<svg width=\"10551\" height=\"6895\"><polygon points=\"5402,596 5407,576 5419,576 5434,596 5917,602 8314,602 8675,892 10074,897 9981,6511 7535,6566 370,6517 376,6026 356,6006 356,6002 366,5998 387,5998 546,401 5400,606 5400,596\" /></svg>"
+        }
+      },
+      "body": {
+        "type": "FeatureCollection",
+        "transformation": {
+          "type": "polynomial",
+          "options": {
+            "order": 1
+          }
+        },
+        "features": [
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                0,
+                0
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -84.4136,
+                33.77093776
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                10551,
+                0
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -84.39626297,
+                33.77093776
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                10551,
+                6895
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -84.39626297,
+                33.76151931
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                0,
+                6895
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -84.4136,
+                33.76151931
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                5275,
+                3447
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -84.40493231,
+                33.76622935
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "type": "Annotation",
+      "@context": [
+        "http://iiif.io/api/extension/georef/1/context.json",
+        "http://iiif.io/api/presentation/3/context.json"
+      ],
+      "motivation": "georeferencing",
+      "target": {
+        "type": "SpecificResource",
+        "source": {
+          "id": "https://iiif.ecds.io/iiif/3/1878_plateG.tiff",
+          "type": "ImageService3",
+          "height": 7578,
+          "width": 11230
+        },
+        "selector": {
+          "type": "SvgSelector",
+          "value": "<svg width=\"11230\" height=\"7578\"><polygon points=\"5999,1119 10330,1050 10456,6951 8169,6991 766,6997 864,1101 3517,1130 3557,831\" /></svg>"
+        }
+      },
+      "body": {
+        "type": "FeatureCollection",
+        "transformation": {
+          "type": "polynomial",
+          "options": {
+            "order": 1
+          }
+        },
+        "features": [
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                0,
+                0
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -84.39842522,
+                33.77114527
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                11230,
+                0
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -84.38085108,
+                33.77114527
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                11230,
+                7578
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -84.38085108,
+                33.76128672
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                0,
+                7578
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -84.39842522,
+                33.76128672
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                5615,
+                3789
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -84.38963815,
+                33.76621614
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "type": "Annotation",
+      "@context": [
+        "http://iiif.io/api/extension/georef/1/context.json",
+        "http://iiif.io/api/presentation/3/context.json"
+      ],
+      "motivation": "georeferencing",
+      "target": {
+        "type": "SpecificResource",
+        "source": {
+          "id": "https://iiif.ecds.io/iiif/3/1878_plateH.tiff",
+          "type": "ImageService3",
+          "height": 7442,
+          "width": 10898
+        },
+        "selector": {
+          "type": "SvgSelector",
+          "value": "<svg width=\"10898\" height=\"7442\"><polygon points=\"6017,681 6019,681 6019,689 10402,771 10431,5823 10438,5823 10438,5825 10460,5830 10460,5840 10439,5861 10221,5861 3206,5823 3109,6568 689,6621 571,1114 5971,1216 5981,685 6007,660 6010,660\" /></svg>"
+        }
+      },
+      "body": {
+        "type": "FeatureCollection",
+        "transformation": {
+          "type": "polynomial",
+          "options": {
+            "order": 1
+          }
+        },
+        "features": [
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                0,
+                0
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -84.38324456,
+                33.77133348
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                10898,
+                0
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -84.36496881,
+                33.77133348
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                10898,
+                7442
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -84.36496881,
+                33.76095861
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                0,
+                7442
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -84.38324456,
+                33.76095861
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                5449,
+                3721
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -84.37410669,
+                33.7661462
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "type": "Annotation",
+      "@context": [
+        "http://iiif.io/api/extension/georef/1/context.json",
+        "http://iiif.io/api/presentation/3/context.json"
+      ],
+      "motivation": "georeferencing",
+      "target": {
+        "type": "SpecificResource",
+        "source": {
+          "id": "https://iiif.ecds.io/iiif/3/1878_plateI.tiff",
+          "type": "ImageService3",
+          "height": 6953,
+          "width": 10420
+        },
+        "selector": {
+          "type": "SvgSelector",
+          "value": "<svg width=\"10420\" height=\"6953\"><polygon points=\"631,412 633,412 633,422 10097,462 10069,6022 10077,6022 10077,6023 10099,6029 10099,6039 10077,6055 10066,6598 4916,6496 4297,6496 574,6560 595,416 619,392 624,392\" /></svg>"
+        }
+      },
+      "body": {
+        "type": "FeatureCollection",
+        "transformation": {
+          "type": "polynomial",
+          "options": {
+            "order": 1
+          }
+        },
+        "features": [
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                0,
+                0
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -84.38999932,
+                33.77876552
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                10420,
+                0
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -84.37261476,
+                33.77876552
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                10420,
+                6953
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -84.37261476,
+                33.76912294
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                0,
+                6953
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -84.38999932,
+                33.76912294
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                5210,
+                3476
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -84.38130704,
+                33.77394506
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "type": "Annotation",
+      "@context": [
+        "http://iiif.io/api/extension/georef/1/context.json",
+        "http://iiif.io/api/presentation/3/context.json"
+      ],
+      "motivation": "georeferencing",
+      "target": {
+        "type": "SpecificResource",
+        "source": {
+          "id": "https://iiif.ecds.io/iiif/3/1878_plateJ.tiff",
+          "type": "ImageService3",
+          "height": 8766,
+          "width": 10633
+        },
+        "selector": {
+          "type": "SvgSelector",
+          "value": "<svg width=\"10633\" height=\"8766\"><polygon points=\"10162,1863 10184,1869 10184,1879 10162,1896 10139,8173 7818,7897 7798,7897 7760,8183 5533,8155 3801,8150 3438,7858 1029,7858 535,7852 511,7828 511,7823 530,7816 530,7814 541,7814 535,690 10167,636 10154,1861 10162,1861\" /></svg>"
+        }
+      },
+      "body": {
+        "type": "FeatureCollection",
+        "transformation": {
+          "type": "polynomial",
+          "options": {
+            "order": 1
+          }
+        },
+        "features": [
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                0,
+                0
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -84.40555602,
+                33.78074882
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                10633,
+                0
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -84.38821026,
+                33.78074882
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                10633,
+                8766
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -84.38821026,
+                33.76886216
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                0,
+                8766
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -84.40555602,
+                33.76886216
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                5316,
+                4383
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -84.39688395,
+                33.7748057
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "type": "Annotation",
+      "@context": [
+        "http://iiif.io/api/extension/georef/1/context.json",
+        "http://iiif.io/api/presentation/3/context.json"
+      ],
+      "motivation": "georeferencing",
+      "target": {
+        "type": "SpecificResource",
+        "source": {
+          "id": "https://iiif.ecds.io/iiif/3/1878_plateK.tiff",
+          "type": "ImageService3",
+          "height": 6955,
+          "width": 10685
+        },
+        "selector": {
+          "type": "SvgSelector",
+          "value": "<svg width=\"10685\" height=\"6955\"><polygon points=\"7672,313 7882,313 7903,292 7904,292 7909,292 7909,314 7909,322 10145,491 10054,6552 9891,6563 9891,6589 9890,6593 9878,6594 9855,6576 9812,6309 9806,6303 8334,6675 546,6697 583,1019 680,276\" /></svg>"
+        }
+      },
+      "body": {
+        "type": "FeatureCollection",
+        "transformation": {
+          "type": "polynomial",
+          "options": {
+            "order": 1
+          }
+        },
+        "features": [
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                0,
+                0
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -84.37903863,
+                33.76362499
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                10685,
+                0
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -84.36102395,
+                33.76362499
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                10685,
+                6955
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -84.36102395,
+                33.75387619
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                0,
+                6955
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -84.37903863,
+                33.75387619
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                5342,
+                3477
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -84.37003213,
+                33.75875143
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "type": "Annotation",
+      "@context": [
+        "http://iiif.io/api/extension/georef/1/context.json",
+        "http://iiif.io/api/presentation/3/context.json"
+      ],
+      "motivation": "georeferencing",
+      "target": {
+        "type": "SpecificResource",
+        "source": {
+          "id": "https://iiif.ecds.io/iiif/3/1878_plateL.tiff",
+          "type": "ImageService3",
+          "height": 7272,
+          "width": 10532
+        },
+        "selector": {
+          "type": "SvgSelector",
+          "value": "<svg width=\"10532\" height=\"7272\"><polygon points=\"10154,651 10197,925 10220,947 10220,954 10198,954 10192,954 10098,6669 9732,6667 9732,6677 9731,6677 9726,6697 9713,6697 9698,6677 9614,6671 635,6573 613,1041 8617,1019 10137,635\" /></svg>"
+        }
+      },
+      "body": {
+        "type": "FeatureCollection",
+        "transformation": {
+          "type": "polynomial",
+          "options": {
+            "order": 1
+          }
+        },
+        "features": [
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                0,
+                0
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -84.37912504,
+                33.75568092
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                10532,
+                0
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -84.36185026,
+                33.75568092
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                10532,
+                7272
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -84.36185026,
+                33.74576351
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                0,
+                7272
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -84.37912504,
+                33.74576351
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                5266,
+                3636
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -84.37048765,
+                33.75072236
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "type": "Annotation",
+      "@context": [
+        "http://iiif.io/api/extension/georef/1/context.json",
+        "http://iiif.io/api/presentation/3/context.json"
+      ],
+      "motivation": "georeferencing",
+      "target": {
+        "type": "SpecificResource",
+        "source": {
+          "id": "https://iiif.ecds.io/iiif/3/1878_plateM.tiff",
+          "type": "ImageService3",
+          "height": 7222,
+          "width": 10567
+        },
+        "selector": {
+          "type": "SvgSelector",
+          "value": "<svg width=\"10567\" height=\"7222\"><polygon points=\"9161,627 9289,1109 9258,2602 9299,2938 9306,2947 9382,2922 9498,2971 9784,3685 9951,3858 10033,3923 10033,3944 9626,4975 9056,6047 7928,7096 4349,6014 4315,6023 4025,6213 3755,6267 3604,6090 3432,5928 3207,5818 1753,5755 1617,5755 1387,5781 643,6254 618,6220 618,6217 628,6214 632,6214 632,6213 638,6211 638,6209 647,6209 661,522 653,522 653,520 632,513 632,511 658,485\" /></svg>"
+        }
+      },
+      "body": {
+        "type": "FeatureCollection",
+        "transformation": {
+          "type": "polynomial",
+          "options": {
+            "order": 1
+          }
+        },
+        "features": [
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                0,
+                0
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -84.41572979,
+                33.75548509
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                10567,
+                0
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -84.39773596,
+                33.75548509
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                10567,
+                7222
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -84.39773596,
+                33.74525984
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                0,
+                7222
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -84.41572979,
+                33.74525984
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                5283,
+                3611
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -84.40673373,
+                33.75037262
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "type": "Annotation",
+      "@context": [
+        "http://iiif.io/api/extension/georef/1/context.json",
+        "http://iiif.io/api/presentation/3/context.json"
+      ],
+      "motivation": "georeferencing",
+      "target": {
+        "type": "SpecificResource",
+        "source": {
+          "id": "https://iiif.ecds.io/iiif/3/1878_plateN.tiff",
+          "type": "ImageService3",
+          "height": 7263,
+          "width": 10586
+        },
+        "selector": {
+          "type": "SvgSelector",
+          "value": "<svg width=\"10586\" height=\"7263\"><polygon points=\"4737,411 4972,525 5152,694 5300,869 5564,816 5860,622 5885,610 5925,616 9567,1720 9562,2049 10053,1643 10245,2026 9904,2242 10212,2950 9561,3303 9513,3546 9729,4214 10087,6898 6007,6898 5986,6914 5975,6914 5975,6892 5975,6885 506,6557 404,781 2081,859 2081,854 2082,854 2088,832 2097,832 2097,831 2117,851 2842,384 3104,346\" /></svg>"
+        }
+      },
+      "body": {
+        "type": "FeatureCollection",
+        "transformation": {
+          "type": "polynomial",
+          "options": {
+            "order": 1
+          }
+        },
+        "features": [
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                0,
+                0
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -84.41814066,
+                33.7478377
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                10586,
+                0
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -84.40053466,
+                33.7478377
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                10586,
+                7263
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -84.40053466,
+                33.73779322
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                0,
+                7263
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -84.41814066,
+                33.73779322
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                5293,
+                3631
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -84.40933766,
+                33.7428163
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "type": "Annotation",
+      "@context": [
+        "http://iiif.io/api/extension/georef/1/context.json",
+        "http://iiif.io/api/presentation/3/context.json"
+      ],
+      "motivation": "georeferencing",
+      "target": {
+        "type": "SpecificResource",
+        "source": {
+          "id": "https://iiif.ecds.io/iiif/3/1878_plateO.tiff",
+          "type": "ImageService3",
+          "height": 7096,
+          "width": 5263
+        },
+        "selector": {
+          "type": "SvgSelector",
+          "value": "<svg width=\"5263\" height=\"7096\"><polygon points=\"791,6657 436,3990 220,3311 270,3069 912,2721 605,2012 944,1797 764,1452 269,1866 274,1506 1424,437 4844,507 4779,6673 1150,6663 1150,6662 1078,6662 1038,6662 1038,6657\" /></svg>"
+        }
+      },
+      "body": {
+        "type": "FeatureCollection",
+        "transformation": {
+          "type": "polynomial",
+          "options": {
+            "order": 1
+          }
+        },
+        "features": [
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                0,
+                0
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -84.40271459,
+                33.74754815
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                5263,
+                0
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -84.39392046,
+                33.74754815
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                5263,
+                7096
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -84.39392046,
+                33.73768861
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                0,
+                7096
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -84.40271459,
+                33.73768861
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                2631,
+                3548
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -84.39831836,
+                33.74261852
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "type": "Annotation",
+      "@context": [
+        "http://iiif.io/api/extension/georef/1/context.json",
+        "http://iiif.io/api/presentation/3/context.json"
+      ],
+      "motivation": "georeferencing",
+      "target": {
+        "type": "SpecificResource",
+        "source": {
+          "id": "https://iiif.ecds.io/iiif/3/1878_plateP.tiff",
+          "type": "ImageService3",
+          "height": 6893,
+          "width": 10489
+        },
+        "selector": {
+          "type": "SvgSelector",
+          "value": "<svg width=\"10489\" height=\"6893\"><polygon points=\"6764,227 9931,270 10105,6567 6943,6398 6875,6399 6875,6389 6875,6399 454,6431 454,6424 460,6424 454,6424 519,205\" /></svg>"
+        }
+      },
+      "body": {
+        "type": "FeatureCollection",
+        "transformation": {
+          "type": "polynomial",
+          "options": {
+            "order": 1
+          }
+        },
+        "features": [
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                0,
+                0
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -84.39550715,
+                33.74712635
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                10489,
+                0
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -84.37814793,
+                33.74712635
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                10489,
+                6893
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -84.37814793,
+                33.73764022
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                0,
+                6893
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -84.39550715,
+                33.73764022
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                5244,
+                3446
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -84.38682837,
+                33.7423841
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "type": "Annotation",
+      "@context": [
+        "http://iiif.io/api/extension/georef/1/context.json",
+        "http://iiif.io/api/presentation/3/context.json"
+      ],
+      "motivation": "georeferencing",
+      "target": {
+        "type": "SpecificResource",
+        "source": {
+          "id": "https://iiif.ecds.io/iiif/3/1878_plateQ.tiff",
+          "type": "ImageService3",
+          "height": 7106,
+          "width": 10637
+        },
+        "selector": {
+          "type": "SvgSelector",
+          "value": "<svg width=\"10637\" height=\"7106\"><polygon points=\"10212,613 10238,647 10238,651 10216,651 10211,651 10186,6755 6921,6805 6921,6814 6921,6835 6908,6835 6887,6814 6555,6809 811,6776 638,499\" /></svg>"
+        }
+      },
+      "body": {
+        "type": "FeatureCollection",
+        "transformation": {
+          "type": "polynomial",
+          "options": {
+            "order": 1
+          }
+        },
+        "features": [
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                0,
+                0
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -84.38015704,
+                33.74744363
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                10637,
+                0
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -84.36249917,
+                33.74744363
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                10637,
+                7106
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -84.36249917,
+                33.73763454
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                0,
+                7106
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -84.38015704,
+                33.73763454
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                5318,
+                3553
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -84.37132893,
+                33.74253922
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "type": "Annotation",
+      "@context": [
+        "http://iiif.io/api/extension/georef/1/context.json",
+        "http://iiif.io/api/presentation/3/context.json"
+      ],
+      "motivation": "georeferencing",
+      "target": {
+        "type": "SpecificResource",
+        "source": {
+          "id": "https://iiif.ecds.io/iiif/3/1878_plateR.tiff",
+          "type": "ImageService3",
+          "height": 7902,
+          "width": 10443
+        },
+        "selector": {
+          "type": "SvgSelector",
+          "value": "<svg width=\"10443\" height=\"7902\"><polygon points=\"3897,1103 10121,1141 10146,1175 10146,1180 10125,1180 10116,1180 10082,7454 640,6860 640,6869 638,6869 633,6890 621,6889 607,6869 612,930\" /></svg>"
+        }
+      },
+      "body": {
+        "type": "FeatureCollection",
+        "transformation": {
+          "type": "polynomial",
+          "options": {
+            "order": 1
+          }
+        },
+        "features": [
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                0,
+                0
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -84.38514038,
+                33.73959998
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                10443,
+                0
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -84.36818887,
+                33.73959998
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                10443,
+                7902
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -84.36818887,
+                33.72893289
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                0,
+                7902
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -84.38514038,
+                33.72893289
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                5221,
+                3951
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -84.37666544,
+                33.7342666
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "type": "Annotation",
+      "@context": [
+        "http://iiif.io/api/extension/georef/1/context.json",
+        "http://iiif.io/api/presentation/3/context.json"
+      ],
+      "motivation": "georeferencing",
+      "target": {
+        "type": "SpecificResource",
+        "source": {
+          "id": "https://iiif.ecds.io/iiif/3/1878_plateS.tiff",
+          "type": "ImageService3",
+          "height": 7027,
+          "width": 10595
+        },
+        "selector": {
+          "type": "SvgSelector",
+          "value": "<svg width=\"10595\" height=\"7027\"><polygon points=\"375,6184 397,6162 408,568 1915,574 4309,579 10136,546 10136,6450 10123,6459 10120,6459 10120,6454 10115,6454 10114,6649 405,6513 406,6196 397,6196 397,6195\" /></svg>"
+        }
+      },
+      "body": {
+        "type": "FeatureCollection",
+        "transformation": {
+          "type": "polynomial",
+          "options": {
+            "order": 1
+          }
+        },
+        "features": [
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                0,
+                0
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -84.40070564,
+                33.73908702
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                10595,
+                0
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -84.38336925,
+                33.73908702
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                10595,
+                7027
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -84.38336925,
+                33.72952492
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                0,
+                7027
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -84.40070564,
+                33.72952492
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                5297,
+                3513
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -84.39203826,
+                33.73430679
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "type": "Annotation",
+      "@context": [
+        "http://iiif.io/api/extension/georef/1/context.json",
+        "http://iiif.io/api/presentation/3/context.json"
+      ],
+      "motivation": "georeferencing",
+      "target": {
+        "type": "SpecificResource",
+        "source": {
+          "id": "https://iiif.ecds.io/iiif/3/1878_plateT.tiff",
+          "type": "ImageService3",
+          "height": 6947,
+          "width": 5669
+        },
+        "selector": {
+          "type": "SvgSelector",
+          "value": "<svg width=\"5669\" height=\"6947\"><polygon points=\"4752,979 4796,979 4796,991 4796,985 5300,985 5289,6518 5269,6545 5259,6545 5253,6523 5251,6523 5251,6518 346,6453 383,1017 375,1017 375,1013 353,999 353,997 380,979\" /></svg>"
+        }
+      },
+      "body": {
+        "type": "FeatureCollection",
+        "transformation": {
+          "type": "polynomial",
+          "options": {
+            "order": 1
+          }
+        },
+        "features": [
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                0,
+                0
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -84.40878756,
+                33.73966935
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                5669,
+                0
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -84.39940018,
+                33.73966935
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                5669,
+                6947
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -84.39940018,
+                33.73010273
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                0,
+                6947
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -84.40878756,
+                33.73010273
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                2834,
+                3473
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -84.4040947,
+                33.73488687
+              ]
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

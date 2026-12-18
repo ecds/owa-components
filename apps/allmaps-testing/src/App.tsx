@@ -5,7 +5,7 @@ import { filterByDate } from "@openhistoricalmap/maplibre-gl-dates";
 import maplibregl, { LngLatBounds } from "maplibre-gl";
 import { useEffect, useRef, useState } from "react";
 
-import { ohm } from "@owa-components/utils";
+import { historicTerrain, ohm } from "@owa-components/utils";
 
 import type { Map } from "maplibre-gl";
 
@@ -26,19 +26,23 @@ const App = () => {
   useEffect(() => {
     if (!containerRef.current) return;
 
+    // bounds: new LngLatBounds(
+    //   [-84.65912515826957, 33.64553108350293],
+    //   [-84.1389908647183, 33.92589381814089],
+    // ),
     const _map = new maplibregl.Map({
-      bounds: new LngLatBounds(
-        [-84.65912515826957, 33.64553108350293],
-        [-84.1389908647183, 33.92589381814089],
-      ),
+      bounds: new LngLatBounds([
+        [-84.41747, 33.72954],
+        [-84.36193, 33.77989],
+      ]),
 
       container: containerRef.current,
-      style: ohm,
+      style: historicTerrain,
     });
 
     _map.once("styledata", () => {
       mapRef.current = _map;
-      filterByDate(_map, "1928-01-01");
+      // filterByDate(_map, "1928-01-01");
       setMap(_map);
 
       setMapLoaded(true);
@@ -54,11 +58,14 @@ const App = () => {
 
     const warpedMapLayer = new WarpedMapLayer();
     map.addLayer(warpedMapLayer);
-    for (const sheet of SHEETS) {
-      warpedMapLayer.addGeoreferenceAnnotationByUrl(
-        `${import.meta.env.BASE_URL}Atlanta_1928_Sheet${sheet}.json`,
-      );
-    }
+    // for (const sheet of SHEETS) {
+    //   warpedMapLayer.addGeoreferenceAnnotationByUrl(
+    //     `${import.meta.env.BASE_URL}Atlanta_1928_Sheet${sheet}.json`,
+    //   );
+    // }
+    warpedMapLayer.addGeoreferenceAnnotationByUrl(
+      `${import.meta.env.BASE_URL}atlanta1878_plates.json`,
+    );
   }, [map, mapLoaded]);
 
   return (
